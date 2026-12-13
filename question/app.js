@@ -72,6 +72,51 @@ function remainder(x, y){return x % y;}
 console.log("5 を 3 で割った余りは" + remainder(5,3) + "です。");
 
 // Q10 スコープ
+// ↓書き換えになります
+function foo() {let x = 1;console.log(x);}
+foo();
+
 
 // 変数 x は関数 foo のスコープ内で宣言されているため、
 // 関数の外から参照することができず、エラーが発生する。
+
+// Q1 標準組み込みオブジェクト
+
+let random = Math.floor(Math.random() * 10);
+console.log(random);
+
+// Q2 コールバック関数
+setTimeout(function() {console.log("Hello World!");}, 3000);
+
+// Q3 if
+let num = -1;
+if (num > 0) {
+  console.log("num is greater than 0");
+} else if (num < 0) {
+  console.log("num is less than 0");
+} else if (num === 0){
+  console.log("num is 0");
+}
+
+// Q4 for
+
+let numbers = [];
+for (let i = 0; i < 100; i++) {
+  numbers.push(i);
+}
+console.log(numbers);
+
+// Q5 for × if
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+for (let value of mixed) {
+  if (typeof value !== 'number') {
+    console.log('not number');
+  } else if (value % 2 === 0) {
+    console.log('even');
+  } else {
+    console.log('odd');
+  }
+}
+
+
